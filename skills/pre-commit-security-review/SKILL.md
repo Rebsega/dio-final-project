@@ -1,3 +1,8 @@
+---
+name: pre-commit-secutity-review
+description: Use sempre antes de enviar commits ao repositório online. Tenha como base sempre realizar verificações de código e assegurar a segurança do código enviado, bem como compatibilidade com os já existetes onlien
+---
+
 # Skill: pre-commit-security-review
  
 ## Propósito
